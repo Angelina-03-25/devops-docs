@@ -13,4 +13,3 @@
 
 Адрес будущего сайта: `https://Angelina-03-25.github.io/devops-docs/`.
 
-[missing](missing-page.md)
