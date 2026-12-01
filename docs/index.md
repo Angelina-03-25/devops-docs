@@ -12,3 +12,4 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://Angelina-03-25.github.io/devops-docs/`.
+
